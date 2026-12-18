@@ -1,0 +1,79 @@
+{
+  "brand": "Blix",
+  "website": "https://blixbike.com",
+  "note": "Regular prices. Product pages govern if values differ.",
+  "models": [
+    {
+      "name": "Packa Genie",
+      "type": "cargo e-bike",
+      "url": "https://blixbike.com/products/packa-electric-cargo-bike",
+      "motor": "750W rear hub",
+      "battery_wh": 672,
+      "battery_dual_wh": 1344,
+      "range_mi": {
+        "single": 40,
+        "dual": 80
+      },
+      "shifting": "Shimano 7-speed",
+      "brakes": "180mm hydraulic disc",
+      "payload_lbs": {
+        "total": 400,
+        "rider_max": 250,
+        "cargo_combined": 200,
+        "cargo_rear": 150,
+        "cargo_front": 50
+      },
+      "rider_fit": "5'1\"-6'3\"",
+      "tires": "24x2.4 in",
+      "class": "Class 2 & 3, up to 28 mph",
+      "certifications": [],
+      "price_usd": 2099
+    },
+    {
+      "name": "Vika X",
+      "type": "folding e-bike",
+      "url": "https://blixbike.com/products/vika-x-folding-ebike",
+      "motor": "500W / 55Nm",
+      "battery_wh": 614.4,
+      "battery_removable": true,
+      "range_mi": 70,
+      "shifting": "MicroSHIFT 8-speed electronic automatic, torque sensor",
+      "weight_lbs": 55,
+      "payload_lbs": 312,
+      "rider_fit": "4'10\"-6'2\"",
+      "folded_in": "36x21x29",
+      "tires": "20x2.4 in",
+      "lights": "Front high/low beam, rear brake light with turn signals",
+      "certifications": [
+        "UL 2849",
+        "UL 2271"
+      ],
+      "price_usd": 1799
+    },
+    {
+      "name": "Sol X",
+      "type": "step-through e-bike",
+      "url": "https://blixbike.com/products/sol-x-cruiser-ebike",
+      "motor": "750W / 70Nm",
+      "battery_wh": 614.4,
+      "battery_removable": true,
+      "range_mi": 70,
+      "shifting": "MicroSHIFT 8-speed electronic automatic, torque sensor",
+      "brakes": "180mm hydraulic disc",
+      "weight_lbs": 62,
+      "payload_lbs": {
+        "total": 400,
+        "rider_max": 318
+      },
+      "rider_fit": "5'1\"-6'2\"",
+      "step_through_in": 17,
+      "lights": "Front high/low beam, rear brake light with turn signals",
+      "certifications": [
+        "UL 2849"
+      ],
+      "price_usd": 1899
+    }
+  ],
+  "last_verified": "2026-12-18",
+  "price_note": "MSRP regular prices; see blixbike.com for current offers"
+}
