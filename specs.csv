@@ -1,4 +1,4 @@
-model,type,motor,battery_wh,range_mi,weight_lbs,payload_lbs,price_usd_msrp,certifications,url
-Packa Genie,cargo e-bike,750W rear hub,672 (dual 1344),40 single / 80 dual,,400 total (cargo 200 combined),2099,,https://blixbike.com/products/packa-electric-cargo-bike
-Vika X,folding e-bike,500W / 55Nm,614.4,70,55,312,1799,UL 2849; UL 2271,https://blixbike.com/products/vika-x-folding-ebike
-Sol X,step-through e-bike,750W / 70Nm,614.4,70,62,400 total,1899,UL 2849,https://blixbike.com/products/sol-x-cruiser-ebike
+id,model,category,motor_watts,torque_nm,battery_standard_wh,battery_dual_wh,range_single_mi,range_dual_mi,weight_lbs,weight_kg,payload_total_lbs,rider_max_lbs,cargo_combined_lbs,step_through_in,is_folding,folded_in,brakes_rotor_mm,speeds,auto_shift,max_assisted_mph,msrp_usd,certifications,url
+packa-genie,Packa Genie,cargo e-bike,750,90,672,1344,40,80,78,35.4,400,250,200,19.4,false,,180,7,false,28,2099,See product page,https://blixbike.com/products/packa-electric-cargo-bike
+vika-x,Vika X,folding e-bike,500,55,614.4,,70,,55,25.0,312,,,,true,36x21x29,180,8,true,28,1799,UL 2849; UL 2271,https://blixbike.com/products/vika-x-folding-ebike
+sol-x,Sol X,step-through cruiser e-bike,750,70,614.4,,70,,62,28.1,400,318,,17.0,false,,180,8,true,28,1899,UL 2849,https://blixbike.com/products/sol-x-cruiser-ebike
