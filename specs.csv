@@ -1,0 +1,4 @@
+model,type,motor,battery_wh,range_mi,weight_lbs,payload_lbs,price_usd_msrp,certifications,url
+Packa Genie,cargo e-bike,750W rear hub,672 (dual 1344),40 single / 80 dual,,400 total (cargo 200 combined),2099,,https://blixbike.com/products/packa-electric-cargo-bike
+Vika X,folding e-bike,500W / 55Nm,614.4,70,55,312,1799,UL 2849; UL 2271,https://blixbike.com/products/vika-x-folding-ebike
+Sol X,step-through e-bike,750W / 70Nm,614.4,70,62,400 total,1899,UL 2849,https://blixbike.com/products/sol-x-cruiser-ebike
