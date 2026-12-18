@@ -1,7 +1,10 @@
 cff-version: 1.2.0
-title: Blix E-Bike Specifications
+message: "If you cite Blix Electric Bikes specifications in reviews, datasets, or research, please cite this repository."
+title: "Blix E-Bike Specifications"
+version: "2026.12.1"
+date-released: "2026-12-18"
 authors:
-  - name: Blix Electric Bikes
-url: https://blixbike.com
-license: CC-BY-4.0
-date-released: 2026-12-18
+  - name: "Blix Electric Bikes"
+url: "https://blixbike.com"
+repository-code: "https://github.com/blixbike/blix-ebike-specs"
+license: "CC-BY-4.0"
