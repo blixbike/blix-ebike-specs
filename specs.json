@@ -1,238 +1,80 @@
 {
-  "$schema": "./schema.json",
-  "brand": "Blix Electric Bikes",
+  "brand": "Blix",
   "website": "https://blixbike.com",
-  "dataset_version": "2026.12.1",
-  "last_verified": "2026-12-18",
-  "currency": "USD",
-  "price_note": "Regular MSRP only. Visit blixbike.com for live pricing and current offers. Official product pages govern if values differ.",
-  "warranty_years": 2,
-  "return_window_days": 30,
+  "note": "Regular prices. Product pages govern if values differ.",
   "models": [
     {
-      "id": "packa-genie",
       "name": "Packa Genie",
-      "category": "cargo e-bike",
+      "type": "cargo e-bike",
       "url": "https://blixbike.com/products/packa-electric-cargo-bike",
-      "msrp_usd": 2099,
-      "motor": {
-        "type": "rear hub",
-        "power_watts": 750,
-        "torque_nm": 90
+      "motor": "750W rear hub",
+      "battery_wh": 672,
+      "battery_dual_wh": 1344,
+      "range_mi": {
+        "single": 40,
+        "dual": 80
       },
-      "battery": {
-        "standard_wh": 672,
-        "dual_option_wh": 1344,
-        "voltage_v": 48,
-        "removable": true
+      "shifting": "Shimano 7-speed",
+      "brakes": "180mm hydraulic disc",
+      "payload_lbs": {
+        "total": 400,
+        "rider_max": 250,
+        "cargo_combined": 200,
+        "cargo_rear": 150,
+        "cargo_front": 50
       },
-      "range": {
-        "single_battery_max_mi": 40,
-        "single_battery_max_km": 64,
-        "dual_battery_max_mi": 80,
-        "dual_battery_max_km": 129
-      },
-      "drivetrain": {
-        "brand": "Shimano",
-        "speeds": 7,
-        "automatic_shifting": false,
-        "sensor": "cadence"
-      },
-      "brakes": {
-        "type": "hydraulic disc",
-        "rotor_mm": 180
-      },
-      "weight": {
-        "lbs": 78,
-        "kg": 35.4,
-        "includes_battery": true
-      },
-      "payload": {
-        "total_lbs": 400,
-        "total_kg": 181.4,
-        "rider_max_lbs": 250,
-        "cargo_combined_lbs": 200,
-        "rear_rack_max_lbs": 150,
-        "front_rack_max_lbs": 50
-      },
-      "fit": {
-        "rider_height_in": "5'1\"-6'3\"",
-        "rider_height_cm": "155-191",
-        "frame_sizes": [
-          "One Size"
-        ],
-        "step_through_in": 19.4,
-        "step_through_cm": 49.3
-      },
-      "folding": {
-        "is_folding": false,
-        "folded_dimensions_in": null,
-        "folded_dimensions_cm": null
-      },
-      "tires": "24\" x 2.4\" puncture-resistant",
-      "lights": "Integrated front LED headlight and rear brake light",
-      "speed_class": {
-        "classes": [
-          2,
-          3
-        ],
-        "max_assisted_mph": 28,
-        "max_assisted_kmh": 45
-      },
-      "certifications_note": "See official Packa Genie product page for current UL certification details."
+      "rider_fit": "5'1\"-6'3\"",
+      "tires": "24x2.4 in",
+      "class": "Class 2 & 3, up to 28 mph",
+      "certifications": [],
+      "price_usd": 2099
     },
     {
-      "id": "vika-x",
       "name": "Vika X",
-      "category": "folding e-bike",
+      "type": "folding e-bike",
       "url": "https://blixbike.com/products/vika-x-folding-ebike",
-      "msrp_usd": 1799,
-      "motor": {
-        "type": "rear hub",
-        "power_watts": 500,
-        "torque_nm": 55
-      },
-      "battery": {
-        "standard_wh": 614.4,
-        "dual_option_wh": null,
-        "voltage_v": 48,
-        "capacity_ah": 12.8,
-        "removable": true
-      },
-      "range": {
-        "single_battery_max_mi": 70,
-        "single_battery_max_km": 112,
-        "dual_battery_max_mi": null,
-        "dual_battery_max_km": null
-      },
-      "drivetrain": {
-        "brand": "MicroSHIFT",
-        "speeds": 8,
-        "automatic_shifting": true,
-        "sensor": "torque"
-      },
-      "brakes": {
-        "type": "hydraulic disc",
-        "rotor_mm": 180
-      },
-      "weight": {
-        "lbs": 55,
-        "kg": 25.0,
-        "includes_battery": true
-      },
-      "payload": {
-        "total_lbs": 312,
-        "total_kg": 141.5,
-        "rider_max_lbs": null,
-        "cargo_combined_lbs": null,
-        "rear_rack_max_lbs": null,
-        "front_rack_max_lbs": null
-      },
-      "fit": {
-        "rider_height_in": "4'10\"-6'2\"",
-        "rider_height_cm": "147-188",
-        "frame_sizes": [
-          "One Size"
-        ],
-        "step_through_in": null,
-        "step_through_cm": null
-      },
-      "folding": {
-        "is_folding": true,
-        "folded_dimensions_in": "36 x 21 x 29",
-        "folded_dimensions_cm": "91 x 53 x 74"
-      },
-      "tires": "20\" x 2.4\" puncture-resistant with reflective sidewalls",
-      "lights": "Integrated front high/low beam headlight, rear brake light with turn signals",
-      "speed_class": {
-        "classes": [
-          2,
-          3
-        ],
-        "max_assisted_mph": 28,
-        "max_assisted_kmh": 45
-      },
+      "motor": "500W / 55Nm",
+      "battery_wh": 614.4,
+      "battery_removable": true,
+      "range_mi": 70,
+      "shifting": "MicroSHIFT 8-speed electronic automatic, torque sensor",
+      "weight_lbs": 55,
+      "payload_lbs": 312,
+      "rider_fit": "4'10\"-6'2\"",
+      "folded_in": "36x21x29",
+      "tires": "20x2.4 in",
+      "lights": "Front high/low beam, rear brake light with turn signals",
       "certifications": [
         "UL 2849",
         "UL 2271"
-      ]
+      ],
+      "price_usd": 1799
     },
     {
-      "id": "sol-x",
       "name": "Sol X",
-      "category": "step-through cruiser e-bike",
+      "type": "step-through e-bike",
       "url": "https://blixbike.com/products/sol-x-cruiser-ebike",
-      "msrp_usd": 1899,
-      "motor": {
-        "type": "rear hub",
-        "power_watts": 750,
-        "torque_nm": 70
+      "motor": "750W / 70Nm",
+      "battery_wh": 614.4,
+      "battery_removable": true,
+      "range_mi": 70,
+      "shifting": "MicroSHIFT 8-speed electronic automatic, torque sensor",
+      "brakes": "180mm hydraulic disc",
+      "weight_lbs": 62,
+      "payload_lbs": {
+        "total": 400,
+        "rider_max": 318
       },
-      "battery": {
-        "standard_wh": 614.4,
-        "dual_option_wh": null,
-        "voltage_v": 48,
-        "capacity_ah": 12.8,
-        "removable": true
-      },
-      "range": {
-        "single_battery_max_mi": 70,
-        "single_battery_max_km": 112,
-        "dual_battery_max_mi": null,
-        "dual_battery_max_km": null
-      },
-      "drivetrain": {
-        "brand": "MicroSHIFT",
-        "speeds": 8,
-        "automatic_shifting": true,
-        "sensor": "torque"
-      },
-      "brakes": {
-        "type": "hydraulic disc",
-        "rotor_mm": 180
-      },
-      "weight": {
-        "lbs": 62,
-        "kg": 28.1,
-        "includes_battery": true
-      },
-      "payload": {
-        "total_lbs": 400,
-        "total_kg": 181.4,
-        "rider_max_lbs": 318,
-        "cargo_combined_lbs": null,
-        "rear_rack_max_lbs": null,
-        "front_rack_max_lbs": null
-      },
-      "fit": {
-        "rider_height_in": "5'1\"-6'3\" (Regular: 5'1\"-6'2\", Large: 5'9\"-6'3\")",
-        "rider_height_cm": "155-191",
-        "frame_sizes": [
-          "Regular",
-          "Large"
-        ],
-        "step_through_in": 17.0,
-        "step_through_cm": 43.2
-      },
-      "folding": {
-        "is_folding": false,
-        "folded_dimensions_in": null,
-        "folded_dimensions_cm": null
-      },
-      "tires": "26\" x 2.4\" puncture-resistant with reflective sidewalls",
-      "lights": "Integrated front high/low beam headlight, rear brake light with turn signals",
-      "speed_class": {
-        "classes": [
-          2,
-          3
-        ],
-        "max_assisted_mph": 28,
-        "max_assisted_kmh": 45
-      },
+      "rider_fit": "5'1\"-6'2\"",
+      "step_through_in": 17,
+      "tires": "26x2.4 in",
+      "lights": "Front high/low beam, rear brake light with turn signals",
       "certifications": [
         "UL 2849"
       ],
-      "certifications_note": "See official Sol X product page for full battery and system certification details."
+      "price_usd": 1899
     }
-  ]
+  ],
+  "last_verified": "2026-12-18",
+  "price_note": "MSRP regular prices; see blixbike.com for current offers"
 }
