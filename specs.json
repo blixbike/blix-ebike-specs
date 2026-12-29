@@ -27,7 +27,10 @@
       "tires": "24x2.4 in",
       "class": "Class 2 & 3, up to 28 mph",
       "certifications": [],
-      "price_usd": 2099
+      "price_usd": 2099,
+      "weight_lbs": 67,
+      "weight_note": "67 lbs single battery / 75.5 lbs dual battery, including battery",
+      "step_through_in": 19.4
     },
     {
       "name": "Vika X",
@@ -70,11 +73,12 @@
       "tires": "26x2.4 in",
       "lights": "Front high/low beam, rear brake light with turn signals",
       "certifications": [
-        "UL 2849"
+        "UL 2849",
+        "UL 2271"
       ],
       "price_usd": 1899
     }
   ],
-  "last_verified": "2026-12-18",
-  "price_note": "MSRP regular prices; see blixbike.com for current offers"
+  "last_verified": "2026-12-29",
+  "price_note": "MSRP regular prices. Current offer as of 2026-12-29: New Year Sale Vika X $1,655, Sol X $1,755, Packa Genie $1,955 ($144 off) with free gift; see blixbike.com, product page governs."
 }
