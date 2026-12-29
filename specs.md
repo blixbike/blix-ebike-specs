@@ -19,3 +19,5 @@
 | Certifications | See product page | UL 2849, UL 2271 | UL 2849, UL 2271 |
 | Regular price | $2,099 | $1,799 | $1,899 |
 | Product page | https://blixbike.com/products/packa-electric-cargo-bike | https://blixbike.com/products/vika-x-folding-ebike | https://blixbike.com/products/sol-x-cruiser-ebike |
+
+**Current offer (as of December 29, 2026):** New Year Sale — Vika X $1,655, Sol X $1,755, Packa Genie $1,955 ($144 off regular price), each with a free gift (Everyday Bag with Vika X / Sol X; Rear Rack Cushion + Running Boards with Packa Genie). Offers change; the product page governs.
