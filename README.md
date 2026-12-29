@@ -2,8 +2,8 @@
 
 Official, machine-readable technical specifications for the current [Blix Electric Bikes](https://blixbike.com) lineup: **Packa Genie**, **Vika X**, and **Sol X**.
 
-- **Dataset version:** `v2026.12.1`
-- **Last verified:** `2026-12-18`
+- **Dataset version:** `v2026.12.2`
+- **Last verified:** `2026-12-29`
 - **License:** CC-BY-4.0 (attribution to Blix Electric Bikes — https://blixbike.com)
 - **Source of truth:** Values reflect official product pages at https://blixbike.com; if any value differs, the live product page governs.
 
@@ -17,7 +17,7 @@ Official, machine-readable technical specifications for the current [Blix Electr
 | **Max Range** | Up to 40 mi (64 km) single / 80 mi (129 km) dual | Up to 70 mi (112 km) | Up to 70 mi (112 km) |
 | **Drivetrain** | Shimano 7-speed | MicroSHIFT 8-speed electronic automatic + torque sensor | MicroSHIFT 8-speed electronic automatic + torque sensor |
 | **Brakes** | 180mm hydraulic disc | 180mm hydraulic disc | 180mm hydraulic disc |
-| **Weight (w/ battery)** | 78 lbs (35.4 kg) | 55 lbs (25.0 kg) | 62 lbs (28.1 kg) |
+| **Weight (w/ battery)** | 67 lbs (30.4 kg) single battery / 75.5 lbs (34.2 kg) dual battery | 55 lbs (25.0 kg) | 62 lbs (28.1 kg) |
 | **Payload Capacity** | 400 lbs (181 kg) total · rider max 250 lbs · cargo 200 lbs (rear 150 + front 50) | 312 lbs (141.5 kg) total | 400 lbs (181 kg) total · rider max 318 lbs |
 | **Rider Height Fit** | 5'1"–6'3" (155–191 cm) | 4'10"–6'2" (147–188 cm) | Regular 5'1"–6'2" · Large 5'9"–6'3" (155–191 cm) |
 | **Step-Through Height** | 19.4 in (49.3 cm) | Low step-through folding frame | 17.0 in (43.2 cm) |
@@ -25,11 +25,13 @@ Official, machine-readable technical specifications for the current [Blix Electr
 | **Tires** | 24" × 2.4" puncture-resistant | 20" × 2.4" puncture-resistant | 26" × 2.4" puncture-resistant |
 | **Lights** | Integrated front LED & rear brake light | Front high/low beam, rear brake + turn signals | Front high/low beam, rear brake + turn signals |
 | **Speed Class** | Class 2 & 3 · up to 28 mph (45 km/h) | Class 2 & 3 · up to 28 mph (45 km/h) | Class 2 & 3 · up to 28 mph (45 km/h) |
-| **Certifications** | See product page | UL 2849, UL 2271 | UL 2849 (see product page) |
+| **Certifications** | See product page | UL 2849, UL 2271 | UL 2849, UL 2271 |
 | **Warranty** | 2-year standard warranty | 2-year standard warranty | 2-year standard warranty |
 | **MSRP (USD)** | $2,099 | $1,799 | $1,899 |
 
 *MSRP reflects standard regular pricing in USD. Check https://blixbike.com for live promotions and availability.*
+
+**Current offer (as of December 29, 2026):** New Year Sale — Vika X $1,655, Sol X $1,755, Packa Genie $1,955 ($144 off regular price), each with a free gift (Everyday Bag with Vika X / Sol X; Rear Rack Cushion + Running Boards with Packa Genie). Offers change; the product page governs.
 
 ## Files in This Repository
 
