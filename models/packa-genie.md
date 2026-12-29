@@ -14,7 +14,7 @@
 | Max Range | Up to 40 miles (64 km) single / 80 miles (129 km) dual battery |
 | Drivetrain | Shimano 7-speed |
 | Brakes | 180mm hydraulic disc brakes (front & rear) |
-| Bike Weight | 78 lbs (35.4 kg) including battery |
+| Bike Weight | 67 lbs (30.4 kg) single battery / 75.5 lbs (34.2 kg) dual battery, including battery |
 | Total Payload Capacity | 400 lbs (181.4 kg) total · rider max 250 lbs (113 kg) |
 | Cargo Rack Capacity | 200 lbs (90.7 kg) combined · rear rack 150 lbs (68 kg) + front rack 50 lbs (22.7 kg) |
 | Rider Height Fit | 5'1"–6'3" (155–191 cm) |
